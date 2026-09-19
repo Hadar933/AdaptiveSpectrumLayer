@@ -1,3 +1,5 @@
+
+
 # A Deep Inverse-Mapping Model For A Flapping Robotic Wing (ICLR 2025)
 Official PyTorch Implementation for the "A Deep Inverse-Mapping Model for a Flapping Robotic Wing" Paper (ICLR 2025)
 
@@ -32,7 +34,7 @@ Official PyTorch Implementation for the "A Deep Inverse-Mapping Model for a Flap
 1. Clone the repository:
   ```bash
   git clone https://github.com/hadar933/AdaptiveSpectrumLayer.git
-  cd repo
+  cd AdaptiveSpectrumLayer
   ```
 
 2. Create a virtual environment and activate it:
